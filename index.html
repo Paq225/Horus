@@ -77,9 +77,9 @@ button.on{background:var(--red);border-color:var(--red);color:#fff}
 <section class="band" id="top">
  <div class="wrap hero" id="mappa">
   <div>
-   <div class="kick"><i></i><span>Sabato 5 dicembre 2026 · aggiornato alle 4:38 con le chiusure di venerdì</span></div>
-   <h1>Nvidia ammette falle nei controlli, l'AI affonda Wall Street, nel Golfo cade un F-16 americano</h1>
-   <p class="lede">Il Nasdaq perde il 2,4% per il rallentamento di OpenAI; a mercati chiusi Nvidia rinvia il bilancio trimestrale e ammette debolezze nei controlli. Bitcoin scende sotto 50.000 dollari. Sui fronti: Kyiv sotto attacco per il quarto giorno, gli Houthi colpiscono Riyadh, NATO e UE chiedono a Mosca una data per trattare.</p>
+   <div class="kick"><i></i><span>Lunedì 7 dicembre 2026 · aggiornato alle 15:50 · Europa in seduta, Wall Street nelle prime battute</span></div>
+   <h1>Tesla crolla dopo il no alla fusione con SpaceX, Taiwan perde il 5% sui chip, la Fed prepara il rialzo</h1>
+   <p class="lede">Lunedì difficile per la tecnologia: Tesla cede circa il 12% in apertura, la Borsa di Taipei il 5,1% mentre il governo valuta strette sull'export di chip, Nvidia resta sotto pressione. Bitcoin risale sopra 46.000 dopo il minimo sotto 41.000. Sui fronti: il Pentagono conferma che l'F-16 di Hormuz è stato colpito da un aereo americano, Israele uccide il capo militare di Hamas, un drone Houthi centra un grattacielo di Riyadh.</p>
    <div class="card story" id="story" aria-live="polite"></div>
    <div class="ctrls">
     <button id="play" class="on" aria-pressed="true">⏸ Pausa modalità video</button>
@@ -123,21 +123,21 @@ td.r,th.r{text-align:right;white-space:nowrap;font-family:"IBM Plex Mono",monosp
 </style>
 <section class="band" id="mercati" style="background:linear-gradient(180deg,var(--bg),#0c1418)">
  <div class="wrap">
-  <div class="sh rv"><h2>Mercati: l'AI trascina giù Wall Street</h2><p>Chiusure di venerdì 4 dicembre. Chip e cloud travolti dal caso OpenAI e dai guai di Nvidia, mentre farmaceutici e piccole società tengono. Settimana piatta per S&amp;P 500 e Dow; si riapre lunedì 7.</p></div>
+  <div class="sh rv"><h2>Mercati: Tesla e i chip tengono sotto Wall Street</h2><p>Chiusure di venerdì 4 dicembre per i livelli USA, variazioni di lunedì 7 in corso. Saltano le nozze Tesla-SpaceX, Taiwan affonda, l'Europa tiene intorno alla parità in attesa della Fed di mercoledì.</p></div>
   <div class="kpis rv" id="kpis"></div>
   <div class="two">
-   <div class="card rv"><h3>Variazione di oggi</h3><p class="sub">Indici e asset, % sulla seduta precedente</p><div class="rows" id="day"></div></div>
+   <div class="card rv"><h3>Variazione di oggi</h3><p class="sub">Lunedì 7 dicembre, % sulla seduta precedente (USA nei primi scambi)</p><div class="rows" id="day"></div></div>
    <div class="card rv"><h3>Da inizio anno: petrolio su, oro ed euro giù</h3><p class="sub">Variazione % dal 1° gennaio 2026, la guerra all'Iran ha spinto il greggio</p><div class="rows" id="year"></div></div>
   </div>
   <div class="two">
-   <div class="card rv"><h3>Chi ha mosso il listino</h3><p class="sub">Titoli protagonisti, variazioni di chiusura del 4 dicembre</p>
+   <div class="card rv"><h3>Chi ha mosso il listino</h3><p class="sub">Titoli protagonisti di lunedì 7 dicembre (in corso), venerdì dove indicato</p>
     <div class="scroll"><table class="stack"><thead><tr><th>Titolo</th><th class="r">Var.</th><th>Perché</th></tr></thead><tbody id="movers"></tbody></table></div></div>
-   <div class="card rv"><h3>Il calendario che conta</h3><p class="sub">Fed e BCE verso il rialzo mentre il lavoro frena</p>
+   <div class="card rv"><h3>Il calendario che conta</h3><p class="sub">Settimana di Fed, inflazione USA e trimestrali dei chip</p>
     <div class="cal">
-     <div><b>9 dic</b><span><strong>Fed</strong>: decisione alle 20 italiane. Tassi al 3,75–4,00%, il mercato prezza oltre il 94% di probabilità di un rialzo di 0,25 nonostante i −6.000 posti di novembre.</span></div>
-     <div><b>9 dic</b><span><strong>Nvidia</strong>: termine per depositare il 10-Q in ritardo. Occhi sull'indagine del board su Jensen Huang.</span></div>
-     <div><b>17 dic</b><span><strong>BCE</strong>: deposito al 2,50%, rialzo a 2,75% atteso. Inflazione eurozona scesa al 3,7% a novembre (core 2,4%), Italia al 5,6%.</span></div>
-     <div><b>Dic</b><span><strong>Trump-Xi</strong>: vertice atteso entro fine mese, con chip ed export sul tavolo.</span></div>
+     <div><b>9 dic</b><span><strong>Fed</strong>: decisione alle 20 italiane. Tassi al 3,75–4,00%, il mercato prezza oltre il 94% di probabilità di un rialzo di 0,25, il secondo con Warsh. Lo stesso giorno scade il termine per il 10-Q di <strong>Nvidia</strong> e pubblicano <strong>Broadcom</strong> e <strong>Adobe</strong>.</span></div>
+     <div><b>10 dic</b><span><strong>Inflazione USA</strong> di novembre. Jensen Huang davanti alla commissione Intelligence della Camera. Aste dei <strong>BTP</strong> il 10 e l'11.</span></div>
+     <div><b>14-15 dic</b><span><strong>G20</strong>: Zelensky non è stato invitato.</span></div>
+     <div><b>17 dic</b><span><strong>BCE</strong>: deposito al 2,50%, rialzo a 2,75% atteso. Inflazione eurozona al 3,7% a novembre, Italia al 5,6%.</span></div>
     </div></div>
   </div>
  </div>
@@ -190,7 +190,7 @@ td.r,th.r{text-align:right;white-space:nowrap;font-family:"IBM Plex Mono",monosp
 </style>
 <section class="band" id="ai">
  <div class="wrap">
-  <div class="sh rv"><h2>Analisi AI: quattro spunti per il weekend</h2><p>Riflessioni scritte dall'AI a partire dai dati di oggi. Sono chiavi di lettura, non consigli d'investimento.</p></div>
+  <div class="sh rv"><h2>Analisi AI: quattro spunti per la settimana</h2><p>Riflessioni scritte dall'AI a partire dai dati di oggi. Sono chiavi di lettura, non consigli d'investimento.</p></div>
   <div class="ai">
    <div class="rv" id="theses"></div>
    <div class="card ask rv">
@@ -247,28 +247,25 @@ footer a{color:#a9c9c3}
 <footer class="band" id="fonti">
  <div class="wrap">
   <h2 style="font-size:30px;margin-bottom:8px">Fonti</h2>
-  <p class="mut" style="margin:0 0 10px">Dati raccolti il 5 dicembre 2026 all'alba: chiusure di venerdì 4 dicembre, i mercati riaprono lunedì 7. Oro e Bitcoin sono indicativi perché le fonti divergono. Le valutazioni di tensione e le analisi sono dell'AI.</p>
+  <p class="mut" style="margin:0 0 10px">Dati raccolti lunedì 7 dicembre 2026 nel primo pomeriggio: livelli USA alle chiusure di venerdì 4, variazioni di oggi in corso e quindi provvisorie. Oro, Brent e Bitcoin sono indicativi. Le valutazioni di tensione e le analisi sono dell'AI.</p>
   <ol>
-   <li><a href="https://portfolio-terminal.com/markets/stock-market-close/december-4-2026">Portfolio Terminal · chiusure di Wall Street</a></li>
-   <li><a href="https://globicus.com/daily-markets-2026-12-04/">Globicus · indici, tassi, valute e materie prime</a></li>
-   <li><a href="https://www.dimsumdaily.hk/dow-drops-nearly-400-points-and-nasdaq-loses-over-2-as-nvidia-leads-artificial-intelligence-sell-off/">Dimsum Daily · Nvidia, Broadcom, CoreWeave e Fed</a></li>
-   <li><a href="https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/">Eurasia Business News · OpenAI e rendimenti</a></li>
-   <li><a href="https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/">StockAnalysis · Nvidia rinvia il 10-Q</a></li>
-   <li><a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-dives-below-50k-first-210621456.html">Yahoo Finance · Bitcoin sotto 50.000</a></li>
-   <li><a href="https://cryptonews.net/news/bitcoin/33848719/">Cryptonews · Bitcoin e avviso NSA</a></li>
-   <li><a href="https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-milano-chiude-debole-04-pesano-technoprobe-e-prysmian_4dde2718-a528-4c56-8465-1ac99d7238dc.html">ANSA · chiusura di Piazza Affari e spread</a></li>
-   <li><a href="https://quifinanza.it/dirette/borsa-ultime-notizie-4-dicembre-2026/1026850/">QuiFinanza · Borsa del 4 dicembre</a></li>
-   <li><a href="https://www.teleborsa.it/DettaglioNews/131_2026-12-01_TLB/Eurozona-Intesa-inflazione-scende-pi-delle-attese-ma-resta-coerente-con-rialzo-BCE-a-dicembre.html">Teleborsa · inflazione eurozona e BCE</a></li>
-   <li><a href="https://chartinglens.com/blog/fed-rate-hike-december-2026">ChartingLens · calendario Fed</a></li>
-   <li><a href="https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night">Al Jazeera · F-16 e Houthi su Riyadh</a></li>
-   <li><a href="https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/">CBS News · Iran, Libano, Yemen e rial</a></li>
-   <li><a href="https://www.fdd.org/overnight-brief/december-4-2026/">FDD Overnight Brief · panoramica globale</a></li>
-   <li><a href="https://www.kyivpost.com/post/92114">Kyiv Post · missili balistici su Kyiv</a></li>
-   <li><a href="https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-4-2026">ISW · valutazione del 4 dicembre</a></li>
-   <li><a href="https://www.yahoo.com/news/world/articles/nato-eu-ukraine-call-russia-003335535.html">DPA via Yahoo · NATO, UE e Ucraina sui negoziati</a></li>
-   <li><a href="https://www.gmanetwork.com/news/topstories/world/1011709/nepal-declares-dead-thousands-missing-since-august-floods/story/">Reuters via GMA · Nepal</a></li>
-   <li><a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-december-5-2026-cognition-hits-78b-openai-courts-california-mistral-models-car-4cl4">DEV Community · AI del 5 dicembre</a></li>
-   <li><a href="https://worldattention.com/daily-briefing/2026-12-05">WorldAttention · tecnologia e business</a></li>
+   <li><a href="https://www.home.saxo/en-mena/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026">Saxo · Market Quick Take del 7 dicembre</a></li>
+   <li><a href="https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html">Yahoo Finance · Wall Street, Bitcoin, petrolio e VIX</a></li>
+   <li><a href="https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/">24/7 Wall St. · chiusure di venerdì e titoli</a></li>
+   <li><a href="https://www.local10.com/news/2026/12/07/early-markets-are-mixed-tesla-and-spacex-call-off-merger-talks/">AP via Local10 · apertura di Wall Street</a></li>
+   <li><a href="https://stockanalysis.com/news/tesla-spacex-end-merger-talks-valuation/">StockAnalysis · Tesla e SpaceX chiudono i colloqui</a></li>
+   <li><a href="https://www.malaymail.com/news/money/2026/12/07/taiwan-stocks-plunge-more-than-5pc-in-chipmaker-selloff/246327">Malay Mail · Taiwan −5%</a></li>
+   <li><a href="https://www.teleborsa.it/News/2026/12/07/borse-europee-caute-in-attesa-della-fed-a-milano-pochi-volumi-con-clima-festivo-27.html">Teleborsa · Piazza Affari, spread e cambi</a></li>
+   <li><a href="https://www.ansa.it/sito/notizie/economia/2026/12/07/borsa-milano-in-calo-pesano-nexi-e-stm_a84898bd-6b62-4377-932f-a2652b5987ba.html">ANSA · Milano, Nexi e Stm</a></li>
+   <li><a href="https://quifinanza.it/dirette/borsa-ultime-notizie-7-dicembre-2026/1027083/">QuiFinanza · Borsa del 7 dicembre</a></li>
+   <li><a href="https://www.milanofinanza.it/news/borse-oggi-diretta-07-dicembre-2026-chiusura-apertura-europee-borsa-milano-ftse-mib-piazza-affari-202612070734228473">Milano Finanza · Borse in diretta</a></li>
+   <li><a href="https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/07-december-2026">CaixaBank Research · mercati del 7 dicembre</a></li>
+   <li><a href="https://www.justsecurity.org/167115/early-edition-december-7-2026/">Just Security · Early Edition del 7 dicembre</a></li>
+   <li><a href="https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft">Al Jazeera · F-16 e Iran</a></li>
+   <li><a href="https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-7-2026">Khaleej Times · blocco navale e petroliera Fogas</a></li>
+   <li><a href="https://news.theater-strategy.org/en/headlines/2026-12-07">Global Watch · titoli del 7 dicembre</a></li>
+   <li><a href="https://kyivindependent.com/">Kyiv Independent · Ucraina</a></li>
+   <li><a href="https://www.thecodew.com/2026/12/ai-watch-december-7.html">The CODEW · AI Watch del 7 dicembre</a></li>
    <li><a href="https://luma.com/nrdl3ieb">IPN · Tommaso Masi e il suo libro</a></li>
   </ol>
  </div>
@@ -283,71 +280,70 @@ const fmt=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(2).replace('.',',')+'%';
 
 /* ---------- mercati ---------- */
 const K=[
- {l:'S&P 500',v:'7.297',c:-1.47},{l:'Nasdaq Composite',v:'24.187',c:-2.37},{l:'Dow Jones',v:'50.761',c:-0.77},
- {l:'FTSE MIB',v:'49.893',c:-0.40},{l:'Brent ($/barile)',v:'91,4',c:-1.61},{l:'Oro ($/oncia)',v:'~3.800',c:null,n:'In rialzo dopo i dati sul lavoro'},
- {l:'Bitcoin ($)',v:'<50.000',c:null,n:'Minimo da agosto 2024'},{l:'Euro/dollaro',v:'1,083',c:0.08,n:'−7,8% da inizio anno'},
- {l:'Spread BTP-Bund',v:'100',c:null,n:'Punti base, BTP 10 anni ~4,3%'},{l:'Treasury 10 anni',v:'5,02%',c:null,n:'−5 pb dopo i dati sul lavoro'},
- {l:'VIX',v:'21,7',c:null,n:'+3,2 punti in una seduta'}
+ {l:'S&P 500',v:'7.297',c:-1.47,n:'Chiusura di venerdì; oggi circa −0,6%'},{l:'Nasdaq Composite',v:'24.187',c:-2.37,n:'Oggi circa −1,3% in apertura'},{l:'Dow Jones',v:'50.761',c:-0.77,n:'Oggi intorno alla parità'},
+ {l:'FTSE MIB',v:'49.893',c:-0.40,n:'Venerdì; oggi intorno alla parità'},{l:'Brent ($/barile)',v:'~93',c:1.4,n:'Petroliere colpite vicino agli Emirati'},{l:'Oro ($/oncia)',v:'~3.790',c:null,n:'Poco mosso dopo il massimo di 3.823'},
+ {l:'Bitcoin ($)',v:'~46.600',c:1.25,n:'Nel weekend sotto 41.000, minimo da gennaio 2024'},{l:'Euro/dollaro',v:'1,083',c:null,n:'Stabile'},
+ {l:'Spread BTP-Bund',v:'99',c:null,n:'Punti base, BTP 10 anni 4,21%'},{l:'Treasury 10 anni',v:'5,01%',c:null,n:'Venerdì −8 pb dopo i dati sul lavoro'},
+ {l:'VIX',v:'22,9',c:null,n:'+1,2 punti in avvio di settimana'}
 ];
 document.getElementById('kpis').innerHTML=K.map(k=>`<div class="kpi"><div class="l">${esc(k.l)}</div><div class="v">${esc(k.v)}</div>${k.c!=null?`<div class="c ${k.c>=0?'up':'dn'}">${fmt(k.c)}</div>`:''}${k.n?`<div class="n">${esc(k.n)}</div>`:''}</div>`).join('');
-document.getElementById('tick').innerHTML=(K.concat([{l:'Nvidia',v:'',c:-7.81},{l:'Broadcom',v:'',c:-7.82},{l:'CoreWeave',v:'',c:-12},{l:'WTI',v:'83,1 $',c:-1.53},{l:'Russell 2000',v:'2.773',c:-0.21},{l:'Fincantieri',v:'',c:4.18}])).map(k=>`<span><b>${esc(k.l)}</b>${esc(k.v)} ${k.c!=null?`<span class="${k.c>=0?'up':'dn'}">${fmt(k.c)}</span>`:''}</span>`).join('').repeat(2);
+document.getElementById('tick').innerHTML=(K.concat([{l:'Tesla',v:'',c:-12},{l:'Taiex',v:'38.886',c:-5.07},{l:'TSMC',v:'',c:-5.3},{l:'SpaceX (pre-mercato)',v:'',c:3.3},{l:'WTI',v:'~84 $',c:1.4},{l:'Amplifon',v:'',c:3.5},{l:'Nexi',v:'',c:-2.4}])).map(k=>`<span><b>${esc(k.l)}</b>${esc(k.v)} ${k.c!=null?`<span class="${k.c>=0?'up':'dn'}">${fmt(k.c)}</span>`:''}</span>`).join('').repeat(2);
 
 const rows=(id,data,max)=>{document.getElementById(id).innerHTML=data.map(d=>`<div class="row"><span>${esc(d[0])}</span><div class="t"><i data-w="${Math.min(Math.abs(d[1])/max*50,50)}" style="${d[1]>=0?'left:50%':'right:50%'};background:${d[1]>=0?'var(--teal)':'var(--red)'}"></i></div><span class="p ${d[1]>=0?'up':'dn'}">${fmt(d[1]).replace(/,(\d)\d%/,',$1%')}</span></div>`).join('')};
-rows('day',[['CoreWeave',-12],['Broadcom',-7.82],['Nvidia',-7.81],['Nikkei',-2.70],['Nasdaq Comp.',-2.37],['Brent',-1.61],['S&P 500',-1.47],['Dow Jones',-0.77],['FTSE MIB',-0.40],['Russell 2000',-0.21],['DAX',0.40],['FTSE 100',0.46],['Fincantieri',4.18]],12);
+rows('day',[['Tesla',-12],['TSMC',-5.3],['Taiex',-5.07],['MediaTek',-3.3],['Nexi',-2.4],['Stm',-2.1],['Nasdaq Comp.',-1.3],['S&P 500',-0.6],['Nikkei',-0.5],['Dow Jones',0.1],['Bitcoin',1.25],['Brent',1.4],['Amplifon',3.5]],12);
 rows('year',[['Brent',50.3],['WTI',44.7],['Nikkei',19.1],['Russell 2000',11.7],['FTSE 100',10.5],['S&P 500',6.6],['Nasdaq Comp.',4.1],['Euro/dollaro',-7.8],['Oro',-12.0],['Hang Seng',-13.1]],50);
 
-const M=[['Nvidia','−7,8%','Report su OpenAI; a mercati chiusi rinvia il 10-Q e ammette debolezze nei controlli: −2,7% dopo l\'orario'],['Broadcom','−7,8%','OpenAI sotto i target di ricavo: colpita la filiera dei chip AI'],['CoreWeave','−12%','Il cloud per l\'AI dipende dai grandi clienti come OpenAI'],['Microsoft','−3,7%','Socio chiave di OpenAI, tra i titoli che pesano di più sull\'S&P'],['Eli Lilly','+2,4%','Rotazione verso farmaceutici e difensivi'],['Fincantieri','+4,2%','Commessa da 120 milioni dalla marina albanese'],['Lottomatica','+3,3%','Studio di Deutsche Bank su viaggi e tempo libero'],['Technoprobe','−4,0%','Nuova ondata di pessimismo sull\'AI'],['Prysmian','−3,9%','Cavi per data center, stesso motivo'],['Banco BPM','−1,5%','Banche giù per le misure fiscali della manovra']];
+const M=[['Tesla','−12%','Saltano i colloqui di fusione con SpaceX: nessun accordo su valutazione e termini'],['SpaceX','+3,3%','In rialzo prima dell\'apertura dopo lo stop alla fusione'],['Nvidia','−5,8%','Ancora vendite dopo il rinvio del 10-Q; Taiwan indaga sui chip triangolati verso la Cina'],['TSMC (Taipei)','−5,3%','Taiwan valuta più controlli sull\'export di chip avanzati'],['Oracle (ven.)','−9,4%','Timori sul debito: il bond 2036 rende un record dell\'8,91%'],['Kioxia (Tokyo)','fino a +12%','Riacquisto di azioni da 13,7 miliardi di dollari e quotazione negli USA'],['Amplifon','+3,5%','Morgan Stanley alza il prezzo obiettivo'],['Banco BPM','+1,4%','Voci di un interesse di UniCredit nel fine settimana'],['Nexi','−2,4%','Jefferies taglia a underperform, obiettivo 3,60 euro'],['Stm','−2,1%','I chip europei seguono Nvidia e Taiwan']];
 document.getElementById('movers').innerHTML=M.map(m=>`<tr><td><strong>${esc(m[0])}</strong></td><td class="r ${m[1].startsWith('+')?'up':'dn'}">${esc(m[1])}</td><td>${esc(m[2])}</td></tr>`).join('');
 
 /* ---------- notizie e fronti ---------- */
 const S=[
- {id:'ny',ll:[-74,40.7],cat:'Mercati',col:'var(--teal)',t:'Nvidia ammette falle nei controlli, Wall Street affonda',n:'−7,8%',nl:'Nvidia venerdì, poi −2,7% dopo la chiusura',p:'Il Wall Street Journal scrive che OpenAI ha chiuso novembre con 50 miliardi di ricavi annualizzati, quasi il 20% sotto le attese interne: il Nasdaq perde il 2,4%. A mercati chiusi Nvidia rinvia il 10-Q, il primo ritardo dal 2006, e ammette debolezze rilevanti nei controlli legate all\'indagine del board su Jensen Huang.'},
- {id:'hormuz',ll:[56.3,26.6],cat:'Guerra',col:'var(--red)',t:'Hormuz: cade un F-16 americano, il pilota è salvo',n:'17',nl:'petroliere colpite a novembre secondo il monitor britannico',p:'Trump dice che non è chiaro se l\'aereo sia stato abbattuto o abbia avuto un guasto. L\'Iran sostiene che altre tre petroliere hanno urtato mine; Washington non cerca più un accordo e mantiene il blocco navale. Il rial è crollato a circa 3 milioni per dollaro.'},
- {id:'kyiv',ll:[30.5,50.45],cat:'Guerra',col:'var(--red)',t:'Kyiv: quarto giorno di attacchi, missili balistici in serata',n:'14',nl:'morti a Kyiv in due giorni secondo il premier',p:'Venerdì sera missili balistici lanciati dalla regione di Bryansk hanno ucciso almeno 2 persone e ferito 12, tra cui tre ragazzi. Danneggiata la sede della tv pubblica Suspilne. Per l\'ONU gli attacchi diurni dall\'1 al 3 dicembre sono tra i più intensi dal 2022.'},
- {id:'nato',ll:[4.4,50.85],cat:'Diplomazia',col:'var(--sky)',t:'NATO, UE e Ucraina: pronti a trattare, Mosca fissi una data',n:'E5',nl:'Germania, Francia, Regno Unito, Polonia e Italia firmano',p:'Dichiarazione congiunta dopo una videoconferenza con gli inviati USA Witkoff e Kushner sulle garanzie di sicurezza per Kyiv. Mosca manda segnali contrastanti e ha convocato gli ambasciatori britannico e francese per la presunta telefonata Burnham-Macron, che Londra e Parigi definiscono falsa.'},
- {id:'dc',ll:[-77,38.9],cat:'Economia',col:'var(--teal)',t:'USA: −6.000 posti, ma la Fed resta verso il rialzo',n:'94%',nl:'probabilità di un rialzo dei tassi il 9 dicembre',p:'A novembre le buste paga sono calate di 6.000 unità contro un aumento atteso di 86.000. La disoccupazione è scesa al 4,0% e il Treasury a 10 anni al 5,02%, ma il mercato continua a scommettere su un rialzo da 0,25 punti.'},
- {id:'yemen',ll:[46.7,24.7],cat:'Guerra',col:'var(--red)',t:'Gli Houthi colpiscono Riyadh per la terza notte',n:'3',nl:'notti consecutive di attacchi sulla capitale saudita',p:'La coalizione dice di aver intercettato un missile balistico diretto sulla città. Missili e droni Houthi hanno già colpito porti, oleodotti, raffinerie e la sede di Aramco. Al confine, secondo fonti militari citate da AFP, circa 60 soldati yemeniti sono stati uccisi nei giorni scorsi.'},
- {id:'gaza',ll:[35.2,32.6],cat:'Crisi',col:'var(--gold)',t:'Libano in piazza, a Gaza arriva la forza USA',n:'500',nl:'militari della forza guidata dagli USA entro 60 giorni',p:'A Beirut i sostenitori di Hezbollah bloccano le strade contro i processi ai suoi uomini; un rapporto ONU accusa Israele e Hezbollah di crimini di guerra. A Gaza il Board of Peace chiede a Hamas di smettere di ostacolare gli aiuti. In Israele Eisenkot è vicino a formare un governo.'},
- {id:'milano',ll:[9.2,45.46],cat:'Mercati',col:'var(--teal)',t:'Piazza Affari tiene meglio di Wall Street',n:'100',nl:'punti di spread BTP-Bund',p:'Il FTSE MIB chiude a 49.893 (−0,4%). Cadono Technoprobe, Prysmian e STM sul pessimismo per l\'AI e le banche per la manovra; salgono Fincantieri, Lottomatica e Ferrari. L\'inflazione italiana al 5,6% resta la più alta tra i grandi paesi dell\'euro.'},
- {id:'taiwan',ll:[120.5,24],cat:'Tensione',col:'var(--sky)',t:'Chip e Taiwan: l\'export di Nvidia sotto la lente',n:'Dic',nl:'vertice Trump-Xi atteso entro fine mese',p:'L\'indagine interna di Nvidia riguarda anche possibili violazioni dei controlli all\'export e alcune spedizioni a Taiwan. Il Congresso USA lavora a nuove strette sui chip verso la Cina. Taiwan punta sulla difesa "Hellscape" con sciami di droni.'},
- {id:'nepal',ll:[85.3,28.2],cat:'Crisi',col:'var(--gold)',t:'Nepal: 3.915 dispersi dichiarati morti',n:'3.915',nl:'vittime dell\'alluvione glaciale di agosto, 623 stranieri',p:'Il governo ha cambiato la legge per dare alle famiglie i certificati di morte necessari agli aiuti. È il peggior disastro dal terremoto del 2015; la ricostruzione può costare circa 5 miliardi di dollari, quasi un decimo dell\'economia.'}
+ {id:'ny',ll:[-74,40.7],cat:'Mercati',col:'var(--teal)',t:'Tesla e SpaceX rinunciano alla fusione, Tesla crolla',n:'−12%',nl:'Tesla nei primi scambi di lunedì',p:'I comitati indipendenti delle due società di Musk non hanno trovato un accordo su valutazione e termini; Tesla ha sciolto il suo comitato. SpaceX sale del 3,3% prima dell\'apertura. Il Nasdaq perde circa l\'1,3% con Nvidia ancora giù dopo il rinvio del 10-Q, il Dow tiene. È anche il primo giorno delle contrattazioni a 23 ore.'},
+ {id:'taiwan',ll:[120.5,24],cat:'Chip',col:'var(--sky)',t:'Taiwan affonda del 5%: stretta in vista sull\'export di chip',n:'−5,1%',nl:'il Taiex a 38.886 punti, TSMC −5,3%',p:'Il governo di Taipei valuta di estendere i controlli sull\'export di semiconduttori avanzati e lavora con Washington sui chip triangolati illegalmente verso la Cina, dopo lo scandalo Nvidia. L\'ammiraglio Paparo sostiene che la Cina ha testato di nascosto un\'arma spaziale per intercettare un missile.'},
+ {id:'hormuz',ll:[56.3,26.6],cat:'Guerra',col:'var(--red)',t:'Hormuz: l\'F-16 caduto è stato colpito da un aereo americano',n:'~93 $',nl:'il Brent, +1,4% con le petroliere colpite vicino agli Emirati',p:'Il CENTCOM conferma il fuoco amico, il pilota sta bene. Gli USA hanno disabilitato la petroliera Fogas che cercava di forzare il blocco navale. Trump lascia intendere che i raid su larga scala potrebbero riprendere; il presidente Pezeshkian dice che l\'Iran è pronto al dialogo.'},
+ {id:'kyiv',ll:[30.5,50.45],cat:'Guerra',col:'var(--red)',t:'Ucraina: 12 morti nella notte, nel mirino la diga di Kaniv',n:'12',nl:'morti negli attacchi russi della notte',p:'Colpiti Zaporizhzhia, Kryvyi Rih e Kharkiv, dove ci sono 10 feriti tra cui due bambini. Il premier Koretskyi dice che la centrale idroelettrica di Kaniv era un bersaglio primario. Zelensky è a Londra per la Piattaforma di Crimea e chiede agli USA sanzioni più dure; la CIA prevede che Putin combatterà per tutto l\'inverno.'},
+ {id:'gaza',ll:[34.45,31.5],cat:'Guerra',col:'var(--red)',t:'Gaza: Israele uccide il capo militare di Hamas',n:'6',nl:'morti nel raid su Gaza City secondo il ministero di Hamas',p:'L\'esercito israeliano dice di aver ucciso Nafez Sabih, a capo dell\'ala armata di Hamas, durante una fragile tregua. Mladenov, del Board of Peace, prevede l\'ingresso di una forza internazionale entro 30-60 giorni. In Israele Eisenkot annuncia l\'accordo per un governo d\'emergenza.'},
+ {id:'yemen',ll:[46.7,24.7],cat:'Guerra',col:'var(--red)',t:'Un drone Houthi colpisce il grattacielo Faisaliah di Riyadh',n:'267 m',nl:'l\'altezza della torre simbolo della capitale saudita',p:'Le autorità saudite dicono di aver intercettato diversi droni, ma un proiettile ha centrato la torre; si segnala anche un attacco a una centrale elettrica. Nel Golfo altri proiettili hanno colpito petroliere vicino a Fujairah e Khor Fakkan, negli Emirati.'},
+ {id:'nato',ll:[4.4,50.85],cat:'Diplomazia',col:'var(--sky)',t:'L\'Europa prepara il suo schema per trattare con Mosca',n:'4',nl:'gruppi di lavoro: territori, tregua, garanzie, sicurezza europea',p:'Secondo Politico il piano prevede anche sanzioni a scatto se Mosca viola gli accordi. Pistorius chiede agli USA di non accettare le richieste russe: la brigata tedesca in Lituania non si tocca. Il Cremlino dice che la presunta telefonata Burnham-Macron rende la presenza europea al tavolo molto problematica.'},
+ {id:'dc',ll:[-77,38.9],cat:'Economia',col:'var(--teal)',t:'La Fed verso il rialzo nonostante il lavoro in calo',n:'94%',nl:'probabilità di un rialzo dei tassi mercoledì 9',p:'A novembre le buste paga sono calate di 6.000 unità e settembre-ottobre sono stati rivisti di 78.000 al ribasso. Il mercato prezza comunque il secondo rialzo sotto la presidenza Warsh, mentre Trump chiede tagli. Giovedì arriva l\'inflazione di novembre.'},
+ {id:'milano',ll:[9.2,45.46],cat:'Mercati',col:'var(--teal)',t:'Piazza Affari tiene, spread sotto quota 100',n:'99',nl:'punti di spread BTP-Bund, BTP decennale al 4,21%',p:'Milano oscilla intorno alla parità con pochi scambi. Salgono Amplifon, Stellantis, Eni e Banco BPM, sulle voci di un interesse di UniCredit; scendono Nexi, Stm, A2A, Leonardo e Fincantieri. Il Tesoro prepara le aste dei BTP del 10 e 11 dicembre.'}
 ];
 const F=[
- {s:'hormuz',t:'Iran · Stretto di Hormuz',lv:5,b:['Un F-16 USA precipita vicino allo Stretto, pilota salvo','Trump: non serve più un accordo, il blocco navale continua','Il rial a un minimo record di circa 3 milioni per dollaro'],w:'Brent +50% da inizio anno: è il motore dell\'inflazione europea, anche se a novembre è scesa al 3,7%.'},
- {s:'kyiv',t:'Russia · Ucraina',lv:5,b:['Quarto giorno consecutivo di attacchi su Kyiv','Oltre 40 attacchi alla rete energetica in tre giorni','Droni ucraini su impianti russi a 750 km dal confine'],w:'La difesa resta un tema di Borsa: Fincantieri +4,2% venerdì grazie a una commessa navale.'},
- {s:'nato',t:'Europa · NATO · negoziati',lv:3,b:['NATO, UE e Ucraina chiedono a Mosca una data per i colloqui','Polonia: tre missili russi nel suo spazio aereo, servono più difese aeree','Danimarca e Francia verso un\'intesa sulla deterrenza nucleare'],w:'Un vero tavolo negoziale sarebbe la notizia più rilevante per il gas europeo, tornato sopra 80 euro.'},
- {s:'gaza',t:'Israele · Gaza · Libano',lv:4,b:['Forza guidata dagli USA a Gaza entro 60 giorni','Proteste di Hezbollah a Beirut, rapporto ONU sui crimini di guerra','Eisenkot verso un nuovo governo in Israele'],w:'Fronte meno legato ai listini, ma decisivo per la stabilità del Golfo.'},
- {s:'yemen',t:'Mar Rosso · Arabia Saudita',lv:4,b:['Terza notte di attacchi Houthi su Riyadh','Colpiti porti, oleodotti e raffinerie saudite','Rotte di Suez ancora a rischio'],w:'Gli attacchi agli impianti sauditi mantengono un premio di rischio sul petrolio anche quando il prezzo scende.'},
- {s:'taiwan',t:'Cina · Taiwan · chip',lv:3,b:['Indagine su Nvidia anche per possibili violazioni dell\'export','Il Congresso verso nuove strette sui chip per la Cina','Taiwan punta sulla difesa "Hellscape" con sciami di droni'],w:'I semiconduttori sono il punto dove geopolitica e Borsa si toccano: l\'ETF SOXX ha perso il 6% venerdì.'}
+ {s:'hormuz',t:'Iran · Stretto di Hormuz',lv:5,b:['CENTCOM: l\'F-16 caduto venerdì è stato colpito da un altro aereo USA','Disabilitata la petroliera Fogas che forzava il blocco navale','Trump evoca nuovi raid, Teheran si dice pronta al dialogo'],w:'Brent di nuovo verso 93 dollari: ogni petroliera colpita rialza il premio di rischio e rende più lento il calo dell\'inflazione.'},
+ {s:'kyiv',t:'Russia · Ucraina',lv:5,b:['Almeno 12 morti negli attacchi della notte, nel mirino la centrale di Kaniv','Zelensky a Londra per la Piattaforma di Crimea','Kyiv: colpita oltre metà della capacità di raffinazione russa'],w:'Le raffinerie russe fuori uso pesano sull\'offerta di gasolio: un fattore da seguire per i prezzi dei carburanti in Europa.'},
+ {s:'nato',t:'Europa · NATO · negoziati',lv:3,b:['L\'Europa prepara uno schema per i negoziati con sanzioni a scatto','Pistorius: la brigata tedesca in Lituania non è negoziabile','Il capo dell\'MI6 avverte del rischio di escalation e attacchi informatici'],w:'Oggi Leonardo e Fincantieri scendono: il mercato della difesa reagisce a ogni segnale di trattativa.'},
+ {s:'gaza',t:'Israele · Gaza · Libano',lv:4,b:['Ucciso Nafez Sabih, capo dell\'ala militare di Hamas','Forza internazionale a Gaza entro 30-60 giorni','Eisenkot annuncia l\'accordo per un governo d\'emergenza'],w:'Fronte poco legato ai listini, ma un cambio di governo in Israele può cambiare l\'equilibrio di tutta la regione.'},
+ {s:'yemen',t:'Mar Rosso · Arabia Saudita',lv:4,b:['Drone Houthi sulla torre Faisaliah di Riyadh','Segnalato un attacco a una centrale elettrica saudita','Petroliere colpite vicino a Fujairah e Khor Fakkan'],w:'Gli attacchi al Golfo spiegano perché il petrolio sale anche quando le scorte USA crescono.'},
+ {s:'taiwan',t:'Cina · Taiwan · chip',lv:4,b:['Taiwan valuta più controlli sull\'export di chip avanzati','Indagine con Washington sui chip triangolati verso la Cina','Paparo: la Cina ha testato di nascosto un\'arma spaziale anti-missile'],w:'TSMC −5,3% in un giorno: Taiwan è il punto dove geopolitica e Borsa dell\'AI coincidono.'}
 ];
 document.getElementById('fronts').innerHTML=F.map(f=>`<article class="front rv" data-s="${f.s}" tabindex="0"><div class="meta"><span>Tensione</span><span class="meter">${[1,2,3,4,5].map(i=>`<i class="${i<=f.lv?'f':''}"></i>`).join('')}</span></div><h3>${esc(f.t)}</h3><ul>${f.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="why"><b>Per il portafoglio:</b> ${esc(f.w)}</div></article>`).join('');
 
 const C=[
- ['Il primo ritardo di Nvidia dal 2006','L\'ultima volta che Nvidia aveva mancato la scadenza di un rapporto trimestrale era il settembre 2006, per un\'indagine sulle stock option.','StockAnalysis'],
- ['Bitcoin sotto 50.000 per paura dell\'AI','Minimi da agosto 2024: il mercato teme che AI e computer quantistici possano un giorno violarne la crittografia. Per StoneX è «un\'esercitazione antincendio, non un incendio».','Yahoo Finance, Cryptonews'],
- ['Tre milioni di rial per un dollaro','Nei cambiavalute di Teheran il rial tocca il minimo storico, contro un cambio ufficiale di circa 1,96 milioni.','CBS News'],
- ['Cognition vale 78 miliardi','La società dell\'agente di programmazione Devin ha raccolto oltre 3 miliardi: a maggio valeva 26 miliardi, a settembre 48.','DEV Community'],
- ['Mistral simula gli incidenti d\'auto','Crashtral, primo modello "fisico" della francese Mistral, prevede in pochi secondi come si deforma un\'auto in un urto frontale. Addestrato su 40.000 simulazioni.','DEV Community'],
- ['Londra vieta i riscatti agli hacker','Ospedali, comuni, scuole e infrastrutture critiche britanniche non potranno più pagare i ransomware; le aziende medio-grandi dovranno denunciare gli attacchi.','FDD Overnight Brief'],
- ['González torna in Venezuela','Il leader dell\'opposizione rientra dopo oltre due anni di esilio, in un paese che stima 22 miliardi di costi per la ricostruzione dopo il terremoto.','FDD Overnight Brief'],
- ['Il tesoro delle terre rare indonesiane','Prabowo sostiene che i nuovi giacimenti scoperti valgono oltre 200 miliardi di dollari, mentre il mondo cerca alternative alla Cina.','FDD Overnight Brief']
+ ['Addio al "fuoco amico"','Dopo l\'F-16 abbattuto per errore vicino a Hormuz, il Pentagono ha annunciato che smetterà di usare l\'espressione "friendly fire".','Just Security'],
+ ['Wall Street non chiude quasi mai','Da domenica le Borse USA scambiano 23 ore al giorno, con una seduta notturna dalle 21 alle 4 di New York pensata per gli investitori asiatici.','Yahoo Finance, Saxo'],
+ ['Bitcoin sotto 41.000 per paura dell\'AI','Nel weekend il minimo a 40.953 dollari, il più basso da gennaio 2024: OpenAI e Anthropic hanno trovato debolezze in alcuni sistemi di cifratura, anche se dicono che non c\'è una minaccia immediata.','Milano Finanza, Just Security'],
+ ['La NSA vuole leggere per prima','L\'agenzia valuta di limitare la ricerca sulla crittografia fatta con l\'AI: nulla osta di sicurezza per i ricercatori e accesso in anteprima alle scoperte importanti.','Just Security'],
+ ['Un seed da 1,2 miliardi','Discovery Loop, cofondata da Jeff Dean e dedicata all\'AI per la scoperta scientifica, ha raccolto 1,2 miliardi di dollari in un round iniziale con oltre 200 investitori privati.','The CODEW'],
+ ['Oracle paga come un emittente a rischio','Il bond Oracle con scadenza 2036 ha toccato un rendimento record dell\'8,91%: il mercato teme il debito accumulato per i data center.','Saxo'],
+ ['Un volo misterioso a Mosca','Un aereo del governo USA ha fatto una breve tappa non annunciata a Mosca, poi è tornato a Londra passando per Riga.','Kyiv Independent'],
+ ['Gambia, terzo mandato con il 39%','Adama Barrow vince le presidenziali con circa il 39% dei voti contro il 34% di Darboe, con un\'affluenza intorno al 69%.','Just Security']
 ];
 document.getElementById('chic').innerHTML=C.map(c=>`<div class="chi"><h3>${esc(c[0])}</h3><p>${esc(c[1])}</p><small>${esc(c[2])}</small></div>`).join('');
 
 const T=[
- ['L\'AI deve dimostrare di saper incassare','Il caso OpenAI sposta la domanda da "quanto si investe" a "chi paga". Se il cliente più grande rallenta, chip, cloud e data center vengono rivalutati tutti insieme. Il segnale da guardare è se le vendite restano concentrate sull\'AI o si allargano: venerdì il Russell 2000 ha perso solo lo 0,2%.'],
- ['Governance: il rischio che i modelli non vedono','Le debolezze nei controlli di Nvidia sono un rischio diverso dalla domanda di chip: riguardano la fiducia nei numeri. Mercoledì 9 dicembre scade il termine per il 10-Q nello stesso giorno della Fed: due eventi ravvicinati possono amplificare la volatilità, con il VIX già a 21,7.'],
- ['Fed contro lavoro: chi vince?','L\'economia perde posti, ma il mercato prezza comunque un rialzo dei tassi oltre il 94%. È il dilemma di un\'inflazione da energia: alzare i tassi non abbassa il petrolio, ma frena la crescita. Se la Fed segnalasse una pausa dopo dicembre, i rendimenti potrebbero scendere ancora.'],
- ['Italia: lo spread regge, l\'inflazione no','Lo spread a 100 punti dice che i mercati non temono per i conti pubblici, ma l\'inflazione al 5,6% contro il 3,7% dell\'eurozona erode salari e risparmi più che altrove. Con la BCE verso il rialzo il 17 dicembre, i mutui a tasso variabile restano sotto pressione.']
+ ['Musk senza fusione: quanto valeva il sogno','Il −12% di Tesla misura quanta parte del prezzo dipendeva dall\'idea di unirsi a SpaceX, Starlink e xAI. Senza quell\'opzione il titolo torna a essere giudicato su auto, energia e robot. SpaceX che sale mentre Tesla scende dice chi il mercato considerava la parte forte.'],
+ ['Taiwan: il chip come scudo e come costo','Stringere l\'export di chip avanzati aiuta Taipei a restare un alleato indispensabile per Washington, ma pesa su TSMC e sulla Borsa (−5,1%). È lo stesso nodo del caso Nvidia: più controlli significano meno rischi politici e meno ricavi.'],
+ ['Fed: alzare i tassi con il lavoro che frena','Il mercato dà per certo il rialzo di mercoledì anche con buste paga in calo e revisioni al ribasso. Il dato sull\'inflazione di giovedì dirà se è l\'ultimo: con il Brent che risale, la Fed ha poco spazio per una svolta rapida.'],
+ ['Crittografia: un rischio che i listini non sapevano prezzare','La paura che l\'AI indebolisca la cifratura ha colpito prima Bitcoin. Le aziende dicono che i nuovi standard post-quantistici non sono toccati e puntano a migrare entro la prima metà del 2027: finché la transizione non è completa, la volatilità può tornare a ogni nuova notizia.']
 ];
 document.getElementById('theses').innerHTML=T.map(t=>`<div class="thesis"><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p></div>`).join('');
 
 const P=[
- ['Bolla AI o correzione?','Il caso OpenAI e i guai di Nvidia mostrano come poche grandi aziende possano muovere da sole quasi tutto l\'S&P 500.'],
- ['Il trilaterale USA, Cina e Russia','Vertice Trump-Xi atteso a dicembre, nuove strette sui chip in arrivo, Mosca ambigua sui negoziati chiesti da NATO e UE.'],
- ['Il nucleare e l\'energia','Il gas europeo torna sopra 80 euro e il Brent è +50% da inizio anno: la sicurezza energetica resta il nodo dell\'Europa.'],
- ['UE e Regno Unito si riavvicinano','Londra e Parigi rispondono insieme alla falsa telefonata diffusa da Mosca; l\'Italia firma con l\'E5 la dichiarazione sui negoziati.'],
- ['Educazione finanziaria','Fed il 9 e BCE il 17 dicembre verso il rialzo: cosa cambia per mutui variabili, BTP e conti deposito.']
+ ['Bolla AI o correzione?','Tesla −12%, Taiwan −5%, Nvidia ancora giù: pochi grandi nomi stanno spostando da soli gli indici di mezzo mondo.'],
+ ['Il trilaterale USA, Cina e Russia','Taiwan stringe sui chip, la Cina testa un\'arma spaziale secondo il Pentagono, il G20 del 14-15 dicembre si fa senza Zelensky.'],
+ ['Il nucleare e l\'energia','Il Brent risale verso 93 dollari tra blocco navale e petroliere colpite, mentre Kyiv dice di aver messo fuori uso metà delle raffinerie russe.'],
+ ['UE e Regno Unito si riavvicinano','Zelensky a Londra per la Piattaforma di Crimea, l\'Europa prepara il suo schema negoziale, Mosca attacca la presunta telefonata Burnham-Macron.'],
+ ['Educazione finanziaria','Fed il 9, aste dei BTP il 10-11 e BCE il 17: cosa cambia per mutui variabili, BTP e conti deposito.']
 ];
 document.getElementById('topics').innerHTML=P.map(p=>`<div class="topic"><div><b>${esc(p[0])}</b><span class="mut">Tema ricorrente sul canale</span></div><span>${esc(p[1])}</span></div>`).join('');
 
@@ -358,7 +354,7 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 /* ---------- globo satellitare ---------- */
 const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const FOC={ny:{z:3,ids:['840'],lab:'Stati Uniti · Wall Street'},hormuz:{z:4.2,ids:['364'],lab:'Iran · Stretto di Hormuz'},kyiv:{z:3.6,ids:['804'],lab:'Ucraina'},nato:{z:2.6,ids:['056','276','250','826','616','380'],lab:'NATO e UE · Bruxelles'},dc:{z:3,ids:['840'],lab:'Stati Uniti'},yemen:{z:3.4,ids:['682','887'],lab:'Arabia Saudita e Yemen'},gaza:{z:5.5,ids:['376','275','422'],lab:'Israele, Gaza e Libano'},milano:{z:5,ids:['380'],lab:'Italia'},taiwan:{z:4.6,ids:['158','156'],lab:'Taiwan e Cina'},nepal:{z:4.6,ids:['524'],lab:'Nepal'}};
+const FOC={ny:{z:3,ids:['840'],lab:'Stati Uniti · Wall Street'},taiwan:{z:4.6,ids:['158','156'],lab:'Taiwan e Cina'},hormuz:{z:4.2,ids:['364'],lab:'Iran · Stretto di Hormuz'},kyiv:{z:3.6,ids:['804'],lab:'Ucraina'},gaza:{z:5.5,ids:['376','275','422'],lab:'Israele, Gaza e Libano'},yemen:{z:3.4,ids:['682','887'],lab:'Arabia Saudita e Yemen'},nato:{z:2.6,ids:['056','276','250','826','616','380','440'],lab:'Europa e NATO'},dc:{z:3,ids:['840'],lab:'Stati Uniti · Fed'},milano:{z:5,ids:['380'],lab:'Italia'}};
 const RAD=Math.PI/180;
 let countries=null,borders=null,cur=0,playing=!reduce,t0=performance.now(),DUR=8000,drag=null,anim=null,dirty=true;
 let cam={lon:20,lat:30,z:1};
@@ -494,9 +490,9 @@ const sc=innerWidth<700?.5:1;
 Promise.all([tex('earth-day.jpg',sc),tex('earth-night.jpg',sc)]).then(([a,b])=>{TW=a.w;TH=a.h;day=a.d;night=b.d;dirty=true}).catch(()=>{});
 
 /* ---------- analista AI ---------- */
-const CTX='Sei un analista di mercati e geopolitica. Rispondi in italiano, in modo chiaro e diretto, in massimo 180 parole, senza titoli markdown. Usa SOLO questi dati del briefing del 5 dicembre 2026 (chiusure di venerdì 4); se una cosa non è nei dati dillo. Non dare consigli di investimento personalizzati.\nDATI:\n'+
+const CTX='Sei un analista di mercati e geopolitica. Rispondi in italiano, in modo chiaro e diretto, in massimo 180 parole, senza titoli markdown. Usa SOLO questi dati del briefing di lunedì 7 dicembre 2026 (livelli USA alle chiusure di venerdì 4, variazioni di oggi in corso); se una cosa non è nei dati dillo. Non dare consigli di investimento personalizzati.\nDATI:\n'+
  K.map(k=>`${k.l}: ${k.v}${k.c!=null?' ('+fmt(k.c)+')':''}${k.n?' – '+k.n:''}`).join('\n')+'\n'+
- S.map(s=>`${s.t}. ${s.n} ${s.nl}. ${s.p}`).join('\n')+'\nFed 9 dic (decisione alle 20 italiane): tassi 3,75-4,00%, rialzo da 0,25 prezzato oltre il 94%. Nvidia deve depositare il 10-Q entro il 9 dic. BCE 17 dic: deposito 2,50%, rialzo a 2,75% atteso. Inflazione eurozona 3,7% a novembre (core 2,4%), Italia 5,6%. Buste paga USA novembre -6.000, disoccupazione 4,0%. Da inizio anno: Brent +50%, WTI +45%, oro -12%, euro/dollaro -7,8%, S&P 500 +6,6%, Nasdaq +4,1%. Gas TTF sopra 80 euro. Settimana: S&P 500 e Dow invariati, Nasdaq +0,2%.\n'+
+ S.map(s=>`${s.t}. ${s.n} ${s.nl}. ${s.p}`).join('\n')+'\nOggi: Tesla circa -12%, SpaceX +3,3% pre-mercato, Nvidia circa -5,8%, Taiex -5,1%, TSMC -5,3%, Nasdaq circa -1,3%, S&P 500 circa -0,6%, Dow intorno alla parità. Venerdì: Oracle -9,4%, Nvidia -7,8%, Broadcom -7,8%. Fed 9 dic (decisione alle 20 italiane): tassi 3,75-4,00%, rialzo da 0,25 prezzato oltre il 94%. Nvidia deve depositare il 10-Q entro il 9 dic; Broadcom e Adobe pubblicano il 9. Inflazione USA il 10 dic. Aste BTP 10-11 dic. G20 14-15 dic. BCE 17 dic: deposito 2,50%, rialzo a 2,75% atteso. Inflazione eurozona 3,7% a novembre, Italia 5,6%. Buste paga USA novembre -6.000, revisioni -78.000, disoccupazione 4,0%. Da inizio anno (al 4 dic): Brent +50%, oro -12%, euro/dollaro -7,8%, S&P 500 +6,6%, Nasdaq +4,1%.\n'+
  T.map(t=>t[0]+': '+t[1]).join('\n');
 const Q=['Cosa significa per i BTP e i mutui?','L\'AI è una bolla che scoppia?','Quale fronte di guerra pesa di più sui mercati?','Spiegamelo come in un video di 60 secondi'];
 const chips=document.getElementById('chips'),q=document.getElementById('q'),out=document.getElementById('out'),go=document.getElementById('go'),stop=document.getElementById('stop');
